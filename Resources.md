@@ -1,3 +1,6 @@
+## Information about setting up a UEFI boot server
+* https://en.opensuse.org/UEFI_HTTPBoot_Server_Setup
+
 ## Vendor-specific API documentation
 
 ### Dell
