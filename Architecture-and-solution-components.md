@@ -8,7 +8,7 @@ For now, creating the infrastructure for Redfish as a proxy module is probably t
 
 # Server credentials configuration
 
-We'll follow the model of the ipmi module and allow configuring the credentials in a pillar (Will this be picked up form a proxy module as well?) and allow one-time overloading when a Salt command is run on the command line.
+We'll follow the model of the ipmi module and allow configuring the credentials in a pillar or in the minion config (Will this be picked up from a proxy module as well?) and allow one-time overloading when a Salt command is run on the command line.
 
 
      redfish:
