@@ -27,6 +27,14 @@ Unfortunately this is currently only available through vendor extensions.
 * execution module
 * _state module?_
 
+### Storage management to prepare disks etc.
+
+1. List storage controllers
+2. Get controller information
+3. Get PD information
+4. Create/modify/delete RAID including software RAID
+5. Manage and monitor SAS/SATA/NVMe disks
+
 # Monitor system even if OS is down
 
 There's some overlap with monitoring that can be done from the OS (e.g. temperature readings or drive health), but Redfish can potentially do things you can't do from the OS (e.g. tell you that the main power supplies are down) or do them even if the OS has crashed.
