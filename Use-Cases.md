@@ -88,9 +88,9 @@ Powerful use case both for integration into Uyuni and for Salt states that fix s
 
 #### Salt paradigms
 
-# grains (for installed firmware info)
-# execution module (to run ad-hoc queries and enable the state module)
-# state module to do declarative firmware management
+* grains (for installed firmware info)
+* execution module (to run ad-hoc queries and enable the state module)
+* state module to do declarative firmware management
 
 1. Collect current running firmware version
 2. Compare firmware version with a vendor catalog
